@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Thiệp mời tốt nghiệp · HUTECH</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #e5f4ff;
+            color: #123d68;
+            font: 16px/1.6 "Segoe UI", Arial, sans-serif
+        }
+
+        .page {
+            max-width: 1300px;
+            margin: auto;
+            padding: 24px 32px 70px
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #acd4ef;
+            padding-bottom: 18px;
+            font-weight: 800;
+            letter-spacing: .1em
+        }
+
+        .top span {
+            color: #009bd4
+        }
+
+        .meta {
+            font-size: 12px;
+            color: #5e8eaa
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+            gap: 75px;
+            align-items: center;
+            padding-top: 40px
+        }
+
+        .tag {
+            display: inline-block;
+            color: #0879b3;
+            background: #ccecff;
+            border-radius: 30px;
+            padding: 8px 17px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: .08em
+        }
+
+        .intro h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 5vw, 68px);
+            line-height: 1.12;
+            color: #063c71;
+            margin: 22px 0
+        }
+
+        .intro h1 em {
+            color: #118fc8
+        }
+
+        .intro p {
+            max-width: 490px;
+            color: #507590;
+            font-size: 17px
+        }
+
+        .steps {
+            background: white;
+            border: 1px solid #c5e2f3;
+            border-radius: 18px;
+            padding: 20px 22px;
+            margin-top: 27px;
+            max-width: 460px
+        }
+
+        .steps strong {
+            display: block;
+            color: #07578a
+        }
+
+        .steps small {
+            font-size: 14px;
+            color: #6d8da0
+        }
+
+        .date {
+            color: #147faf;
+            font-weight: 700;
+            margin-top: 25px
+        }
+
+        .card-wrap {
+            max-width: 570px;
+            width: 100%;
+            margin: auto;
+            filter: drop-shadow(0 25px 35px #0c609d35)
+        }
+
+        .stage {
+            position: relative
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 12px
+        }
+
+        .guest {
+            position: absolute;
+            top: 68.4%;
+            left: 17%;
+            width: 66%;
+            padding: 4px;
+            text-align: center;
+            background: #fff;
+            color: #073c70;
+            border: 0;
+            border-radius: 4px;
+            font: 700 clamp(13px, 2vw, 22px) "Segoe UI", Arial, sans-serif
+        }
+
+        .guest:focus {
+            outline: 2px solid #3dbbe7
+        }
+
+        .download {
+            margin-top: 16px;
+            width: 100%;
+            padding: 16px;
+            background: #086bb2;
+            border: 0;
+            border-radius: 12px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 800;
+            cursor: pointer
+        }
+
+        .download:hover {
+            background: #04558e
+        }
+
+        .bubbles i {
+            position: fixed;
+            bottom: -80px;
+            border: 1px solid #77c2ee;
+            background: #ffffff55;
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            animation: rise 13s linear infinite;
+            z-index: -1
+        }
+
+        .bubbles i:nth-child(1) {
+            left: 5%
+        }
+
+        .bubbles i:nth-child(2) {
+            left: 33%;
+            animation-delay: -7s;
+            width: 22px;
+            height: 22px
+        }
+
+        .bubbles i:nth-child(3) {
+            right: 5%;
+            animation-delay: -4s;
+            width: 60px;
+            height: 60px
+        }
+
+        @keyframes rise {
+            to {
+                transform: translateY(-120vh)
+            }
+        }
+
+        @media(max-width:800px) {
+            .page {
+                padding: 20px
+            }
+
+            .layout {
+                grid-template-columns: 1fr;
+                gap: 32px
+            }
+
+            .meta {
+                display: none
+            }
+
+            .intro h1 {
+                font-size: 43px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .bubbles i {
+                animation: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bubbles"><i></i><i></i><i></i></div>
+    <div class="page">
+        <header class="top">
+            <div>HUTECH <span>✦</span> GRADUATION DAY</div>
+            <div class="meta">A LITTLE INVITATION, A BIG MILESTONE</div>
+        </header>
+        <main class="layout">
+            <section class="intro">
+                <div class="tag">✦ MỘT NGÀY THẬT ĐẶC BIỆT</div>
+                <h1>Thanh xuân này,<br><em>có bạn là vui.</em></h1>
+                <p>Một hành trình khép lại, một hành trình mới bắt đầu. GnurT mong bạn sẽ cùng đến chung vui và lưu giữ
+                    khoảnh khắc đặc biệt này nhé!</p>
+                <div class="steps"><strong>Viết lời mời dành riêng cho bạn bè</strong><small>Nhập tên trực tiếp trên
+                        thiệp, sau đó tải ảnh PNG để gửi đi.</small></div>
+                <p class="date">15.01.2027 &nbsp; ✦ &nbsp; THU DUC CAMPUS</p>
+            </section>
+            <section class="card-wrap">
+                <div class="stage"><canvas id="card" width="1500" height="2250"
+                        aria-label="Thiệp mời tốt nghiệp"></canvas><input id="guest" class="guest"
+                        value="AE HomeGrown FC" maxlength="48" placeholder="Nhập tên bạn bè..."
+                        aria-label="Tên người được mời"></div><button class="download" id="download">↓ &nbsp; Tải thiệp
+                    mời PNG</button>
+            </section>
+        </main>
+    </div>
+    <script>
+        const canvas = document.getElementById('card'), ctx = canvas.getContext('2d'), guest = document.getElementById('guest');
+        const logo = new Image(), photo = new Image(); logo.src = 'logo.png'; photo.src = 'portrait.png?v=ba-ngon-cu-2';
+        function text(t, x, y, size, color, weight = 'normal', align = 'left', max = 950) { ctx.textAlign = align; ctx.fillStyle = color; ctx.font = weight + ' ' + size + 'px Arial'; ctx.fillText(t, x, y, max) }
+        function round(x, y, w, h, r, fill) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); ctx.fillStyle = fill; ctx.fill() }
+        function sparkle(x, y, r, color) { ctx.save(); ctx.translate(x, y); ctx.strokeStyle = color; ctx.lineWidth = 3; for (let i = 0; i < 8; i++) { ctx.rotate(Math.PI / 4); ctx.beginPath(); ctx.moveTo(0, r * .4); ctx.lineTo(0, r); ctx.stroke() } ctx.restore() }
+        function draw() {
+            ctx.setTransform(1.5, 0, 0, 1.5, 0, 0); ctx.clearRect(0, 0, 1000, 1500);
+            const bg = ctx.createLinearGradient(0, 0, 1000, 1500); bg.addColorStop(0, '#e3f5ff'); bg.addColorStop(.52, '#f8fdff'); bg.addColorStop(1, '#c5eaff'); ctx.fillStyle = bg; ctx.fillRect(0, 0, 1000, 1500);
+            ctx.fillStyle = '#065ca6'; ctx.fillRect(0, 0, 1000, 17); ctx.strokeStyle = '#55afd8'; ctx.lineWidth = 2; ctx.strokeRect(25, 25, 950, 1450); ctx.strokeStyle = '#b1dcec'; ctx.strokeRect(35, 35, 930, 1430);
+            ctx.globalAlpha = .48; ctx.fillStyle = '#a8dff4'; ctx.beginPath(); ctx.arc(80, 520, 90, 0, Math.PI * 2); ctx.arc(930, 760, 120, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1;
+            if (logo.complete && logo.naturalWidth) ctx.drawImage(logo, 60, 48, 100, 100);
+            text('HUTECH UNIVERSITY', 177, 92, 23, '#075888', 'bold'); text('ĐẠI HỌC CÔNG NGHỆ TP. HỒ CHÍ MINH', 177, 124, 17, '#3e7594', 'bold'); text('CLASS OF 2027', 935, 102, 18, '#087cb4', 'bold', 'right');
+            ctx.strokeStyle = '#9fd4ea'; ctx.beginPath(); ctx.moveTo(65, 166); ctx.lineTo(935, 166); ctx.stroke();
+            round(360, 190, 280, 40, 20, '#c8eefa'); text('MỘT NGÀY ĐÁNG NHỚ', 500, 217, 17, '#056c9f', 'bold', 'center');
+            text('LỄ TỐT NGHIỆP', 500, 296, 63, '#073f76', 'bold', 'center'); text('Trân trọng gửi lời mời đến bạn', 500, 339, 25, '#3180a3', 'normal', 'center');
+            sparkle(143, 267, 28, '#efb837'); sparkle(861, 270, 35, '#0699c8'); sparkle(820, 480, 25, '#e4ae37'); sparkle(170, 747, 25, '#168fc5');
+            if (photo.complete && photo.naturalWidth) { let h = 590, w = photo.naturalWidth * h / photo.naturalHeight, x = (1000 - w) / 2; round(x - 9, 368 - 9, w + 18, h + 18, 32, '#fff'); ctx.save(); ctx.beginPath(); ctx.roundRect(x, 368, w, h, 25); ctx.clip(); ctx.drawImage(photo, x, 368, w, h); ctx.restore() }
+            text('✿', 192, 486, 62, '#168fc5', 'bold', 'center'); text('⚽', 813, 790, 52, '#1978b3', 'bold', 'center'); text('✦', 189, 896, 49, '#e8b23e', 'bold', 'center'); text('✿', 820, 901, 50, '#139ac4', 'bold', 'center');
+            round(104, 988, 792, 118, 24, '#ffffff'); text('THÂN MỜI', 500, 1022, 19, '#1686b8', 'bold', 'center');
+            let name = guest.value.trim() || 'Người bạn thân mến', size = 42; ctx.font = 'bold ' + size + 'px Arial'; while (ctx.measureText(name).width > 700 && size > 20) { size--; ctx.font = 'bold ' + size + 'px Arial' } text(name, 500, 1078, size, '#063e70', 'bold', 'center', 700);
+            text('đến chung vui cùng GnurT trong ngày đặc biệt này!', 500, 1150, 25, '#356f91', 'normal', 'center', 850);
+            ctx.strokeStyle = '#a2d4eb'; ctx.beginPath(); ctx.moveTo(125, 1183); ctx.lineTo(875, 1183); ctx.stroke();
+            text('THỜI GIAN', 130, 1224, 19, '#1381b5', 'bold'); text('07:30 · Thứ Sáu', 130, 1261, 29, '#073f70', 'bold'); text('15 tháng 01 năm 2027', 130, 1296, 24, '#356f91');
+            text('ĐỊA ĐIỂM', 560, 1224, 19, '#1381b5', 'bold'); text('Hội trường E3.05-01', 560, 1261, 27, '#073f70', 'bold', 'left', 325); text('Thu Duc Campus', 560, 1296, 24, '#356f91');
+            round(170, 1334, 660, 54, 27, '#d3eefb'); text('Liên hệ: 0933356215 (GnurT)', 500, 1369, 24, '#075581', 'bold', 'center');
+            text('Rất mong được gặp bạn! ✦', 500, 1438, 28, '#087eaf', 'bold', 'center');
+        }
+        logo.onload = photo.onload = draw; guest.addEventListener('input', draw); document.fonts.ready.then(draw); draw();
+        document.getElementById('download').addEventListener('click', () => { draw(); const a = document.createElement('a'); a.download = 'thiep-moi-tot-nghiep.png'; a.href = canvas.toDataURL('image/png'); a.click() });
+    </script>
+</body>
+
+</html>

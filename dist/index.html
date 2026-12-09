@@ -219,11 +219,99 @@
             }
         }
     </style>
+<style>
+#invitation-page{max-width:1250px;margin:0 auto;padding:28px 32px 70px}.welcome-top{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:58px}.welcome-brand{color:#075488;font-size:14px;letter-spacing:.14em;font-weight:800}.admin-open,.back-home{border:1px solid #a6d0e7;background:#fff;border-radius:999px;color:#185d84;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer}.welcome-heading{text-align:center;margin-bottom:32px}.welcome-heading .overline{color:#1086bc;font-weight:800;font-size:13px;letter-spacing:.2em}.welcome-heading h1{font:italic 700 clamp(35px,5vw,60px)/1.15 Georgia,serif;color:#073d6e;margin:12px 0}.welcome-heading p{color:#57809a;margin:0}.wide-card{position:relative;display:grid;grid-template-columns:44% 56%;min-height:580px;overflow:hidden;background:#fff;border:1px solid #c5dfed;border-radius:23px;box-shadow:0 28px 80px #1e77a022}.wide-photo{position:relative;min-height:520px;overflow:hidden;background:#aad4e3}.wide-photo img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:center 25%}.wide-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#06385888,transparent 45%)}.photo-caption{position:absolute;bottom:28px;left:30px;z-index:1;color:#fff;font-size:13px;letter-spacing:.2em;font-weight:700}.wide-content{position:relative;padding:50px 56px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 100% 0,#d4f1ff,transparent 44%),#fff}.uni-line{display:flex;align-items:center;gap:12px;color:#155b8a;font-size:12px;font-weight:800;letter-spacing:.05em}.uni-line img{width:65px;height:65px;object-fit:contain}.public-tag{color:#148ebd;font-weight:800;font-size:13px;letter-spacing:.16em;margin-top:34px}.wide-content h2{font:700 clamp(36px,4vw,57px)/1.12 Georgia,serif;color:#073d70;margin:13px 0 8px}.wide-content .en{color:#1593bb;font-style:italic;margin:0 0 22px}.invitee{background:#e9f8ff;border-left:4px solid #45b8df;padding:15px 20px;color:#155479;border-radius:0 12px 12px 0}.invitee small{display:block;font-size:12px;color:#5f9db8;letter-spacing:.12em;font-weight:700}.invitee strong{font-size:23px}.wide-content .message{color:#5b7f94;font-size:15px;line-height:1.75}.event-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:8px 0 22px}.event-grid small{display:block;color:#76a2b7;font-size:11px;letter-spacing:.12em;font-weight:800}.event-grid strong{color:#104e77;font-size:15px}.event-grid span{display:block;color:#568097;font-size:14px}.welcome-contact{color:#1a709b;font-size:14px;font-weight:700}.welcome-footer{text-align:center;color:#6d9bb2;font-size:13px;margin-top:26px}.back-home{margin:0 0 18px}.login-dialog{border:0;border-radius:20px;padding:0;box-shadow:0 20px 80px #042f4e55;width:min(420px,calc(100% - 32px));color:#103e60}.login-dialog::backdrop{background:#062b42aa}.login-inner{padding:30px}.login-inner h2{margin:0 0 8px;font-size:23px}.login-inner p{color:#67869b;margin:0 0 18px}.login-inner input{width:100%;padding:13px;border:1px solid #a9cede;border-radius:10px;font:inherit}.login-error{color:#bb3341!important;font-size:14px;margin:9px 0!important}.login-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}.login-actions button{padding:11px 17px;border:0;border-radius:10px;cursor:pointer;font-weight:700}.login-actions .submit{background:#087eb3;color:white}.login-actions .cancel{background:#eaf5f9;color:#285a74}[hidden]{display:none!important}@media(max-width:800px){#invitation-page{padding:22px 18px 45px}.welcome-top{margin-bottom:35px}.wide-card{grid-template-columns:1fr}.wide-photo{min-height:390px}.wide-content{padding:32px 26px}.public-tag{margin-top:20px}.event-grid{gap:12px}.wide-content h2{font-size:38px}}
+</style>
+<style>
+.wide-photo{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:1fr 1fr;gap:5px;background:#fff;padding:5px;min-height:520px}
+.wide-photo .photo-tile{position:relative;overflow:hidden;min-height:0;background:#d8edf6}
+.wide-photo .photo-tile:first-child{grid-row:1 / 3}
+.wide-photo .photo-tile img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.wide-photo .photo-tile:first-child img{object-position:center center}
+.wide-photo:after{background:linear-gradient(0deg,#06385899,transparent 28%);pointer-events:none}
+@media(max-width:800px){.wide-photo{min-height:380px}}
+</style>
+<style>
+#invitation-page{max-width:1450px;overflow:hidden;background:radial-gradient(circle at 12% 30%,#a6e0fb 0,transparent 23%),radial-gradient(circle at 89% 57%,#c0eaff 0,transparent 26%)}
+.welcome-heading{position:relative}.welcome-heading:before,.welcome-heading:after{content:'★';position:absolute;color:#eebc50;font-size:25px;top:18px}.welcome-heading:before{left:20%}.welcome-heading:after{right:20%}
+.wide-card{display:block;overflow:visible;max-width:770px;min-height:0;margin:55px auto 0;border:0;background:transparent;box-shadow:none}
+.wide-content{z-index:2;min-height:585px;padding:55px 75px;border:1px solid #bfe3f3;border-radius:24px;box-shadow:0 28px 75px #1e77a033;background:radial-gradient(circle at 100% 0,#d0f1ff,transparent 42%),linear-gradient(145deg,#fff,#f5fcff)}
+.wide-content:after{content:'★  ★  ★';position:absolute;right:42px;top:40px;color:#eebc50;font-size:20px;letter-spacing:6px}
+.wide-photo{position:absolute;inset:0;display:block;min-height:0;overflow:visible;padding:0;background:transparent;pointer-events:none;z-index:3}
+.wide-photo:after,.wide-photo .photo-caption{display:none}
+.wide-photo .photo-tile,.wide-photo .photo-tile:first-child{position:absolute;width:165px;height:216px;padding:7px;background:#fff;border:1px solid #d7eef9;border-radius:15px;box-shadow:0 15px 30px #135f8e40;overflow:hidden;animation:photo-float 5s ease-in-out infinite}
+.wide-photo .photo-tile:nth-child(1){left:-185px;top:34px;animation-delay:0s}
+.wide-photo .photo-tile:nth-child(2){right:-185px;top:135px;animation-delay:-1.5s}
+.wide-photo .photo-tile:nth-child(3){left:-155px;bottom:-10px;width:140px;height:185px;animation-delay:-3s}
+.wide-photo .photo-tile img{position:static;display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:9px}
+.wide-photo .photo-tile:first-child img{object-position:center 25%}
+@keyframes photo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+.welcome-footer{font-size:15px;font-weight:700;margin-top:38px;color:#3685aa}
+@media(max-width:1150px) and (min-width:801px){.wide-card{max-width:650px}.wide-photo .photo-tile{width:125px;height:170px}.wide-photo .photo-tile:nth-child(1){left:-135px}.wide-photo .photo-tile:nth-child(2){right:-135px}.wide-photo .photo-tile:nth-child(3){left:-115px;width:110px;height:150px}}
+@media(max-width:800px){#invitation-page{padding-left:16px;padding-right:16px}.wide-card{margin:0 auto}.wide-photo{position:relative;inset:auto;display:flex;justify-content:center;align-items:center;gap:14px;height:175px;margin:0 auto 18px;overflow:visible}.wide-photo .photo-tile,.wide-photo .photo-tile:first-child,.wide-photo .photo-tile:nth-child(1),.wide-photo .photo-tile:nth-child(2),.wide-photo .photo-tile:nth-child(3){position:relative;left:auto;right:auto;top:auto;bottom:auto;width:27%;max-width:135px;height:160px}.wide-photo .photo-tile:nth-child(2){height:175px}.wide-content{min-height:0;padding:30px 24px}.wide-content:after{right:20px;top:24px;font-size:15px;letter-spacing:2px}.welcome-heading:before{left:2%}.welcome-heading:after{right:2%}}
+@media(prefers-reduced-motion:reduce){.wide-photo .photo-tile{animation:none}}
+</style>
+<style>
+.main-portrait{align-self:center;width:210px;height:310px;object-fit:contain;background:#eaf6fb;object-position:center;border:6px solid #fff;border-radius:90px 90px 18px 18px;box-shadow:0 10px 25px #176c9440;margin:20px 0 20px 20px}
+.wide-photo .photo-tile:nth-child(4){right:-155px;bottom:-10px;width:140px;height:185px;animation-delay:-2s}
+.wide-photo .photo-tile:nth-child(2) img{object-position:center 58%}
+.wide-photo .photo-tile:nth-child(3) img{object-position:center 52%}
+.wide-photo .photo-tile:nth-child(4) img{object-position:center 42%}
+@media(max-width:1150px) and (min-width:801px){.wide-photo .photo-tile:nth-child(4){right:-115px;width:110px;height:150px}}
+@media(max-width:800px){.main-portrait{width:155px;height:235px;margin:10px auto 18px}.wide-photo{gap:8px}.wide-photo .photo-tile:nth-child(1),.wide-photo .photo-tile:nth-child(2),.wide-photo .photo-tile:nth-child(3),.wide-photo .photo-tile:nth-child(4){position:relative;left:auto;right:auto;top:auto;bottom:auto;width:23%;height:145px}.wide-photo .photo-tile:nth-child(2){height:160px}}
+</style>
+<style>.number-pad{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin:15px 0 8px}.number-key{border:1px solid #c5e1ef;border-radius:11px;background:#eef8fd;color:#075681;font:700 20px 'Segoe UI',Arial,sans-serif;padding:12px 0;cursor:pointer}.number-key:hover{background:#d6f0fc}.number-key:disabled,.login-actions button:disabled{opacity:.45;cursor:not-allowed}.login-inner input[readonly]{background:#f6fbfe;letter-spacing:.25em;font-weight:700}</style>
+<style>
+@media(min-width:801px){
+.wide-card{max-width:850px}
+.wide-content{display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:38px;row-gap:0;align-items:center;padding:35px 45px;min-height:0}
+.wide-content>.uni-line{grid-column:1 / -1;grid-row:1;margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid #cce8f4}
+.wide-content>.main-portrait{grid-column:1;grid-row:2 / span 7;width:230px;height:365px;align-self:start;margin:0;object-fit:cover;object-position:center;border-radius:115px 115px 22px 22px}
+.wide-content>.public-tag,.wide-content>h2,.wide-content>.en,.wide-content>.invitee,.wide-content>.message,.wide-content>.event-grid,.wide-content>.welcome-contact{grid-column:2}
+.wide-content>.public-tag{margin-top:0}
+.wide-content>h2{font-size:clamp(34px,3.3vw,48px)}
+.wide-content>.en{margin-bottom:14px}
+.wide-content>.message{margin:12px 0}
+.wide-content>.event-grid{gap:12px;margin:4px 0 14px}
+.wide-content>.welcome-contact{align-self:start}
+.wide-content:after{top:55px;right:45px}
+}
+@media(max-width:800px){
+.wide-content>.uni-line{order:0;width:100%;border-bottom:1px solid #cce8f4;padding-bottom:12px}
+.wide-content>.main-portrait{order:1}
+.wide-content>.public-tag,.wide-content>h2,.wide-content>.en,.wide-content>.invitee,.wide-content>.message,.wide-content>.event-grid,.wide-content>.welcome-contact{order:2}
+.wide-content:after{top:38px}
+}
+#invitation-page{position:relative}
+.welcome-heading:before,.welcome-heading:after{text-shadow:0 0 18px #f4c458aa}
+.wide-card:before,.wide-card:after{position:absolute;z-index:0;pointer-events:none;color:#64bee4;opacity:.7;font-size:26px;letter-spacing:12px}
+.wide-card:before{content:'★  •  ★';top:-35px;left:16%}
+.wide-card:after{content:'•  ★  •';right:8%;bottom:-44px;color:#ecb949}
+</style>
+<style>
+#invitation-page{background-image:radial-gradient(circle at 8% 19%,#f5c65d 0 3px,transparent 4px),radial-gradient(circle at 90% 25%,#36b3df 0 4px,transparent 5px),radial-gradient(circle at 12% 72%,#67c9e7 0 4px,transparent 5px),radial-gradient(circle at 93% 74%,#f4c35e 0 3px,transparent 4px),radial-gradient(circle at 18% 44%,#fff 0 5px,transparent 6px),radial-gradient(circle at 84% 46%,#fff 0 5px,transparent 6px),radial-gradient(circle at 12% 30%,#a6e0fb 0,transparent 23%),radial-gradient(circle at 89% 57%,#c0eaff 0,transparent 26%)}
+.welcome-heading .overline:before,.welcome-heading .overline:after{content:'★  ·  ★';color:#eab550;font-size:12px;letter-spacing:7px;margin:0 18px}
+.wide-content>.main-portrait{height:auto;max-height:none;object-fit:contain;border-radius:18px;background:#eaf6fb}
+.wide-photo .photo-tile img,.wide-photo .photo-tile:first-child img{object-fit:contain;background:#dbeef6}
+@media(max-width:800px){.welcome-heading .overline:before,.welcome-heading .overline:after{font-size:9px;letter-spacing:2px;margin:0 5px}.wide-content>.main-portrait{height:auto;max-width:155px}}
+</style>
+<style>.welcome-heading h1{font-family:"Segoe UI",Arial,sans-serif;font-style:normal;font-weight:800;font-size:clamp(30px,4vw,54px);line-height:1.22;letter-spacing:normal}@media(max-width:800px){.welcome-heading h1{font-size:clamp(29px,7vw,42px)}}</style>
 </head>
 
 <body>
     <div class="bubbles"><i></i><i></i><i></i></div>
-    <div class="page">
+    <div id="invitation-page">
+<header class="welcome-top"><div class="welcome-brand">HUTECH &#9733; GRADUATION DAY</div><button class="admin-open" id="open-admin" type="button">Admin</button></header>
+<section class="welcome-heading"><div class="overline">M&#7896;T NG&#192;Y &#272;&#7862;C BI&#7878;T</div><h1>C&#249;ng GnurT &#273;&#243;n ng&#224;y t&#7889;t nghi&#7879;p</h1><p>M&#7897;t c&#7897;t m&#7889;c th&#7853;t &#273;&#7865;p, s&#7869; vui h&#417;n khi c&#243; b&#7841;n &#7903; &#273;&#243;.</p></section>
+<main class="wide-card"><div class="wide-photo"><div class="photo-tile"><img src="img/anh1.jpg" alt=""></div><div class="photo-tile"><img src="img/anh2.jpg" alt=""></div><div class="photo-tile"><img src="img/anh3.jpg" alt=""></div><div class="photo-tile"><img src="img/anh4.jpg" alt=""></div><span class="photo-caption">CLASS OF 2027 &nbsp; &#9733; &nbsp; HUTECH</span></div>
+<div class="wide-content"><img class="main-portrait" src="img/portrait.png?v=ba-ngon-cu-2" alt="&#7842;nh t&#7889;t nghi&#7879;p c&#7911;a GnurT"><div class="uni-line"><img src="img/logo.png" alt="Logo HUTECH"><span>&#272;&#7840;I H&#7884;C C&#212;NG NGH&#7878;<br>TH&#192;NH PH&#7888; H&#7890; CH&#205; MINH</span></div>
+<div class="public-tag">TH&#431; M&#7900;I T&#7888;T NGHI&#7878;P</div><h2>Chung vui c&#249;ng<br>GnurT nh&#233;!</h2><p class="en">A new chapter begins.</p>
+<div class="invitee"><small>TH&#194;N G&#7916;I</small><strong>K&#237;nh m&#7901;i m&#7885;i ng&#432;&#7901;i</strong></div>
+<p class="message">GnurT tr&#226;n tr&#7885;ng m&#7901;i m&#7885;i ng&#432;&#7901;i &#273;&#7871;n tham d&#7921; l&#7877; t&#7889;t nghi&#7879;p v&#224; c&#249;ng l&#432;u gi&#7919; nh&#7919;ng kho&#7843;nh kh&#7855;c &#273;&#225;ng nh&#7899;.</p>
+<div class="event-grid"><div><small>TH&#7900;I GIAN</small><strong>07:30 &#183; Th&#7913; S&#225;u</strong><span>15 th&#225;ng 01 n&#259;m 2027</span></div><div><small>&#272;&#7882;A &#272;I&#7874;M</small><strong>H&#7897;i tr&#432;&#7901;ng E3.05-01</strong><span>Thu Duc Campus</span></div></div>
+<div class="welcome-contact">Li&#234;n h&#7879; khi &#273;&#7871;n d&#7921;: 0933356215 (GnurT)</div></div></main><p class="welcome-footer">R&#7845;t mong &#273;&#432;&#7907;c g&#7863;p m&#7885;i ng&#432;&#7901;i! &#9733;</p></div>
+<dialog id="admin-dialog" class="login-dialog" aria-labelledby="login-title"><form id="login-form" class="login-inner"><h2 id="login-title">Khu v&#7921;c Admin</h2><p>Ch&#7885;n c&#225;c s&#7889; &#273;&#7875; nh&#7853;p m&#7853;t kh&#7849;u. V&#7883; tr&#237; s&#7869; thay &#273;&#7893;i sau m&#7895;i l&#7847;n nh&#7845;n.</p><label for="admin-password">M&#7853;t kh&#7849;u</label><input id="admin-password" type="password" readonly aria-label="M&#7853;t kh&#7849;u &#273;&#227; nh&#7853;p" placeholder="Ch&#7885;n s&#7889; b&#234;n d&#432;&#7899;i"><div id="number-pad" class="number-pad" aria-label="B&#224;n ph&#237;m s&#7889;"></div><p id="login-error" class="login-error" role="status" aria-live="polite" hidden></p><div class="login-actions"><button class="cancel" id="close-admin" type="button">H&#7911;y</button><button class="cancel" id="delete-digit" type="button">X&#243;a s&#7889;</button><button class="submit" id="submit-admin" type="submit">M&#7903; Admin</button></div></form></dialog>
+<div class="page" id="admin-view" hidden><button type="button" class="back-home" id="back-home">&#8592; V&#7873; thi&#7879;p chung</button>
         <header class="top">
             <div>HUTECH <span>★</span> GRADUATION DAY</div>
             <div class="meta">A LITTLE INVITATION, A BIG MILESTONE</div>
@@ -319,6 +407,19 @@
         logo.onload = photo.onload = project.onload = achievement.onload = draw; guest.addEventListener('input', draw); document.fonts.ready.then(draw); draw();
         document.getElementById('download').addEventListener('click', () => { draw(); const a = document.createElement('a'); a.download = 'thiep-moi-tot-nghiep.png'; a.href = canvas.toDataURL('image/png'); a.click() });
     </script>
+<script>
+const publicPage=document.getElementById('invitation-page'),adminPage=document.getElementById('admin-view'),adminDialog=document.getElementById('admin-dialog'),passwordInput=document.getElementById('admin-password'),loginError=document.getElementById('login-error'),pad=document.getElementById('number-pad'),submitAdmin=document.getElementById('submit-admin'),deleteDigit=document.getElementById('delete-digit');
+const lockKey='graduation-admin-lock-v1';let attempts=0,lockUntil=0,timer=null;
+try{const saved=JSON.parse(localStorage.getItem(lockKey)||'{}');attempts=Number(saved.attempts)||0;lockUntil=Number(saved.until)||0}catch(e){}
+function saveLock(){try{localStorage.setItem(lockKey,JSON.stringify({attempts,until:lockUntil}))}catch(e){}}
+function shufflePad(){const digits=['0','1','2','3','4','5','6','7','8','9'];for(let i=digits.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[digits[i],digits[j]]=[digits[j],digits[i]]}pad.replaceChildren(...digits.map(d=>{const b=document.createElement('button');b.type='button';b.className='number-key';b.textContent=d;b.disabled=Date.now()<lockUntil;b.addEventListener('click',()=>{if(Date.now()<lockUntil)return;if(passwordInput.value.length<4)passwordInput.value+=d;loginError.hidden=true;shufflePad()});return b}))}
+function updateLock(){const seconds=Math.ceil((lockUntil-Date.now())/1000);if(seconds>0){loginError.textContent='Nh\u1eadp sai 5 l\u1ea7n. Vui l\u00f2ng th\u1eed l\u1ea1i sau '+seconds+' gi\u00e2y.';loginError.hidden=false;submitAdmin.disabled=true;deleteDigit.disabled=true;pad.querySelectorAll('button').forEach(b=>b.disabled=true);return}if(lockUntil){lockUntil=0;attempts=0;saveLock()}submitAdmin.disabled=false;deleteDigit.disabled=false;if(timer){clearInterval(timer);timer=null}if(adminDialog.open){loginError.hidden=true;shufflePad()}}
+document.getElementById('open-admin').addEventListener('click',()=>{passwordInput.value='';loginError.hidden=true;shufflePad();adminDialog.showModal();updateLock();if(lockUntil>Date.now()&&!timer)timer=setInterval(updateLock,250)});
+document.getElementById('close-admin').addEventListener('click',()=>adminDialog.close());
+deleteDigit.addEventListener('click',()=>{passwordInput.value=passwordInput.value.slice(0,-1);loginError.hidden=true;shufflePad()});
+document.getElementById('login-form').addEventListener('submit',e=>{e.preventDefault();if(Date.now()<lockUntil){updateLock();return}if(passwordInput.value==='0208'){attempts=0;lockUntil=0;saveLock();adminDialog.close();passwordInput.value='';publicPage.hidden=true;adminPage.hidden=false;window.scrollTo(0,0)}else{attempts++;passwordInput.value='';if(attempts>=5){lockUntil=Date.now()+30000;saveLock();updateLock();if(!timer)timer=setInterval(updateLock,250)}else{saveLock();loginError.textContent='M\u1eadt kh\u1ea9u ch\u01b0a \u0111\u00fang. C\u00f2n '+(5-attempts)+' l\u1ea7n th\u1eed.';loginError.hidden=false;shufflePad()}}});
+document.getElementById('back-home').addEventListener('click',()=>{adminPage.hidden=true;publicPage.hidden=false;window.scrollTo(0,0)});
+</script>
 </body>
 
 </html>

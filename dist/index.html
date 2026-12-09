@@ -296,11 +296,25 @@
 @media(max-width:800px){.welcome-heading .overline:before,.welcome-heading .overline:after{font-size:9px;letter-spacing:2px;margin:0 5px}.wide-content>.main-portrait{height:auto;max-width:155px}}
 </style>
 <style>.welcome-heading h1{font-family:"Segoe UI",Arial,sans-serif;font-style:normal;font-weight:800;font-size:clamp(30px,4vw,54px);line-height:1.22;letter-spacing:normal}@media(max-width:800px){.welcome-heading h1{font-size:clamp(29px,7vw,42px)}}</style>
+<style>
+.party-decor{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.party-decor span,.party-decor i{position:absolute;display:block}
+.party-star{color:#f2bf57;font-size:26px;text-shadow:0 2px 12px #ffd57488}
+.star-a{left:7%;top:30%}.star-b{right:8%;top:32%;font-size:19px}.star-c{right:13%;top:75%;font-size:20px}
+.party-spark{color:#69c8e8;font-size:38px;opacity:.75}
+.spark-a{left:7%;top:60%}.spark-b{right:7%;top:56%;color:#f4c668}.spark-c{left:16%;top:84%;font-size:27px}
+.party-flag{width:130px;height:30px;border-top:2px solid #75bad8;opacity:.8}
+.party-flag:after{content:'';display:block;width:100%;height:20px;background:repeating-linear-gradient(100deg,#4ab3d8 0 13px,transparent 13px 22px,#f3c259 22px 35px,transparent 35px 44px);clip-path:polygon(0 0,100% 0,95% 100%,88% 0,79% 100%,72% 0,63% 100%,56% 0,47% 100%,40% 0,31% 100%,24% 0,15% 100%,8% 0)}
+.flag-left{left:1%;top:18%;transform:rotate(12deg)}.flag-right{right:1%;top:18%;transform:rotate(-12deg)}
+.party-dot{width:9px;height:9px;border-radius:50%;background:#ffca62}.dot-a{left:13%;top:37%}.dot-b{right:13%;top:46%;background:#4ebce1}.dot-c{left:6%;top:77%;background:#4ebce1}.dot-d{right:8%;top:86%}
+.welcome-top,.welcome-heading,.wide-card,.welcome-footer{position:relative}
+@media(max-width:800px){.party-flag{width:70px;opacity:.55}.flag-left{top:16%}.flag-right{top:16%}.party-spark{font-size:22px;opacity:.4}.party-star{font-size:16px}}
+</style>
 </head>
 
 <body>
     <div class="bubbles"><i></i><i></i><i></i></div>
-    <div id="invitation-page">
+    <div id="invitation-page"><div class="party-decor" aria-hidden="true"><span class="party-flag flag-left"></span><span class="party-flag flag-right"></span><span class="party-star star-a">&#9733;</span><span class="party-star star-b">&#9733;</span><span class="party-star star-c">&#9733;</span><span class="party-spark spark-a">&#10035;</span><span class="party-spark spark-b">&#10035;</span><span class="party-spark spark-c">&#10035;</span><i class="party-dot dot-a"></i><i class="party-dot dot-b"></i><i class="party-dot dot-c"></i><i class="party-dot dot-d"></i></div>
 <header class="welcome-top"><div class="welcome-brand">HUTECH &#9733; GRADUATION DAY</div><button class="admin-open" id="open-admin" type="button">Admin</button></header>
 <section class="welcome-heading"><div class="overline">M&#7896;T NG&#192;Y &#272;&#7862;C BI&#7878;T</div><h1>C&#249;ng GnurT &#273;&#243;n ng&#224;y t&#7889;t nghi&#7879;p</h1><p>M&#7897;t c&#7897;t m&#7889;c th&#7853;t &#273;&#7865;p, s&#7869; vui h&#417;n khi c&#243; b&#7841;n &#7903; &#273;&#243;.</p></section>
 <main class="wide-card"><div class="wide-photo"><div class="photo-tile"><img src="img/anh1.jpg" alt=""></div><div class="photo-tile"><img src="img/anh2.jpg" alt=""></div><div class="photo-tile"><img src="img/anh3.jpg" alt=""></div><div class="photo-tile"><img src="img/anh4.jpg" alt=""></div><span class="photo-caption">CLASS OF 2027 &nbsp; &#9733; &nbsp; HUTECH</span></div>

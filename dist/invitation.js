@@ -6,7 +6,7 @@ const logo = new Image(),
   project = new Image(),
   achievement = new Image();
 logo.src = "img/logo.png";
-photo.src = "img/portrait.png?v=ba-ngon-cu-2";
+photo.src = "img/portrait-balanced.png";
 project.src = "img/project.jpg";
 achievement.src = "img/achievement.png";
 function text(

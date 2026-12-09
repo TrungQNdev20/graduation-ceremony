@@ -1,62 +1,184 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Thiệp mời tốt nghiệp · GnurT</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-
-
-
-
-
-
-
-
-
-</head>
-
-<body>
+  <body>
     <div class="bubbles"><i></i><i></i><i></i></div>
-    <div id="invitation-page"><div class="party-decor" aria-hidden="true"><span class="party-flag flag-left"></span><span class="party-flag flag-right"></span><span class="party-star star-a">&#9733;</span><span class="party-star star-b">&#9733;</span><span class="party-star star-c">&#9733;</span><span class="party-spark spark-a">&#10035;</span><span class="party-spark spark-b">&#10035;</span><span class="party-spark spark-c">&#10035;</span><i class="party-dot dot-a"></i><i class="party-dot dot-b"></i><i class="party-dot dot-c"></i><i class="party-dot dot-d"></i></div>
-<header class="welcome-top"><div class="welcome-brand">HUTECH &#9733; GRADUATION DAY</div><button class="admin-open" id="open-admin" type="button">Admin</button></header>
-<section class="welcome-heading"><div class="overline">M&#7896;T NG&#192;Y &#272;&#7862;C BI&#7878;T</div><h1>C&#249;ng GnurT &#273;&#243;n ng&#224;y t&#7889;t nghi&#7879;p</h1><p>M&#7897;t c&#7897;t m&#7889;c th&#7853;t &#273;&#7865;p, s&#7869; vui h&#417;n khi c&#243; b&#7841;n &#7903; &#273;&#243;.</p></section>
-<main class="wide-card"><div class="wide-photo"><div class="photo-tile"><img src="img/anh1.jpg" alt=""></div><div class="photo-tile"><img src="img/anh2.jpg" alt=""></div><div class="photo-tile"><img src="img/anh3.jpg" alt=""></div><div class="photo-tile"><img src="img/anh4.jpg" alt=""></div><span class="photo-caption">CLASS OF 2027 &nbsp; &#9733; &nbsp; HUTECH</span></div>
-<div class="wide-content"><img class="main-portrait" src="img/portrait.png?v=ba-ngon-cu-2" alt="&#7842;nh t&#7889;t nghi&#7879;p c&#7911;a GnurT"><div class="uni-line"><img src="img/logo.png" alt="Logo HUTECH"><span>&#272;&#7840;I H&#7884;C C&#212;NG NGH&#7878;<br>TH&#192;NH PH&#7888; H&#7890; CH&#205; MINH</span></div>
-<div class="public-tag">TH&#431; M&#7900;I T&#7888;T NGHI&#7878;P</div><h2>Chung vui c&#249;ng<br>GnurT nh&#233;!</h2><p class="en">A new chapter begins.</p>
-<div class="invitee"><small>TH&#194;N G&#7916;I</small><strong>K&#237;nh m&#7901;i m&#7885;i ng&#432;&#7901;i</strong></div>
-<p class="message">GnurT tr&#226;n tr&#7885;ng m&#7901;i m&#7885;i ng&#432;&#7901;i &#273;&#7871;n tham d&#7921; l&#7877; t&#7889;t nghi&#7879;p v&#224; c&#249;ng l&#432;u gi&#7919; nh&#7919;ng kho&#7843;nh kh&#7855;c &#273;&#225;ng nh&#7899;.</p>
-<div class="event-grid"><div><small>TH&#7900;I GIAN</small><strong>07:30 &#183; Th&#7913; S&#225;u</strong><span>15 th&#225;ng 01 n&#259;m 2027</span></div><div><small>&#272;&#7882;A &#272;I&#7874;M</small><strong>H&#7897;i tr&#432;&#7901;ng E3.05-01</strong><span>Thu Duc Campus</span></div></div>
-<div class="welcome-contact">Li&#234;n h&#7879; khi &#273;&#7871;n d&#7921;: 0933356215 (GnurT)</div></div></main><p class="welcome-footer">R&#7845;t mong &#273;&#432;&#7907;c g&#7863;p m&#7885;i ng&#432;&#7901;i! &#9733;</p></div>
-<dialog id="admin-dialog" class="login-dialog" aria-labelledby="login-title"><form id="login-form" class="login-inner"><h2 id="login-title">Khu v&#7921;c Admin</h2><p>Ch&#7885;n c&#225;c s&#7889; &#273;&#7875; nh&#7853;p m&#7853;t kh&#7849;u. V&#7883; tr&#237; s&#7869; thay &#273;&#7893;i sau m&#7895;i l&#7847;n nh&#7845;n.</p><label for="admin-password">M&#7853;t kh&#7849;u</label><input id="admin-password" type="password" readonly aria-label="M&#7853;t kh&#7849;u &#273;&#227; nh&#7853;p" placeholder="Ch&#7885;n s&#7889; b&#234;n d&#432;&#7899;i"><div id="number-pad" class="number-pad" aria-label="B&#224;n ph&#237;m s&#7889;"></div><p id="login-error" class="login-error" role="status" aria-live="polite" hidden></p><div class="login-actions"><button class="cancel" id="close-admin" type="button">H&#7911;y</button><button class="cancel" id="delete-digit" type="button">X&#243;a s&#7889;</button><button class="submit" id="submit-admin" type="submit" hidden>M&#7903; Admin</button></div></form></dialog>
-<div class="page" id="admin-view" hidden><button type="button" class="back-home" id="back-home">&#8592; V&#7873; thi&#7879;p chung</button>
-        <header class="top">
-            <div>HUTECH <span>★</span> GRADUATION DAY</div>
-            <div class="meta">A LITTLE INVITATION, A BIG MILESTONE</div>
-        </header>
-        <main class="layout">
-            <section class="intro">
-                <div class="tag">★ MỘT NGÀY THẬT ĐẶC BIỆT</div>
-                <h1>Thanh xuân này,<br><em>có bạn là vui.</em></h1>
-                <p>Một hành trình khép lại, một hành trình mới bắt đầu. GnurT mong bạn sẽ cùng đến chung vui và lưu giữ
-                    khoảnh khắc đặc biệt này nhé!</p>
-                <p class="date">15.01.2027 &nbsp; ★ &nbsp; THU DUC CAMPUS</p>
-            </section>
-            <section class="card-wrap">
-                <div class="stage"><canvas id="card" width="1800" height="2250"
-                        aria-label="Thiệp mời tốt nghiệp"></canvas><input id="guest" class="guest"
-                        maxlength="48" placeholder="Nhập tên bạn bè..."
-                        aria-label="Tên người được mời"></div><button class="download" id="download">↓ &nbsp; Tải thiệp
-                    mời PNG</button>
-            </section>
-        </main>
-
-
+    <div id="invitation-page">
+      <div class="party-decor" aria-hidden="true">
+        <span class="party-flag flag-left"></span
+        ><span class="party-flag flag-right"></span
+        ><span class="party-star star-a">★</span
+        ><span class="party-star star-b">★</span
+        ><span class="party-star star-c">★</span
+        ><span class="party-spark spark-a">✳</span
+        ><span class="party-spark spark-b">✳</span
+        ><span class="party-spark spark-c">✳</span
+        ><i class="party-dot dot-a"></i><i class="party-dot dot-b"></i
+        ><i class="party-dot dot-c"></i><i class="party-dot dot-d"></i>
+      </div>
+      <header class="welcome-top">
+        <div class="welcome-brand">HUTECH ★ GRADUATION DAY</div>
+        <button class="admin-open" id="open-admin" type="button">Admin</button>
+      </header>
+      <section class="welcome-heading">
+        <div class="overline">
+          MỘT NGÀY ĐẶC BIỆT
+        </div>
+        <h1>Cùng GnurT đón ngày tốt nghiệp</h1>
+        <p>
+          Một cột mốc thật đẹp, sẽ vui
+          hơn khi có bạn ở đó.
+        </p>
+      </section>
+      <main class="wide-card">
+        <div class="wide-photo">
+          <div class="photo-tile"><img src="img/anh1.jpg" alt="" /></div>
+          <div class="photo-tile"><img src="img/anh2.jpg" alt="" /></div>
+          <div class="photo-tile"><img src="img/anh3.jpg" alt="" /></div>
+          <div class="photo-tile"><img src="img/anh4.jpg" alt="" /></div>
+          <span class="photo-caption"
+            >CLASS OF 2027 &nbsp; ★ &nbsp; HUTECH</span
+          >
+        </div>
+        <div class="wide-content">
+          <img
+            class="main-portrait"
+            src="img/portrait.png?v=ba-ngon-cu-2"
+            alt="Ảnh tốt nghiệp của GnurT"
+          />
+          <div class="uni-line">
+            <img src="img/logo.png" alt="Logo HUTECH" /><span
+              >ĐẠI HỌC CÔNG NGHỆ<br />THÀNH
+              PHỐ HỒ CHÍ MINH</span
+            >
+          </div>
+          <div class="public-tag">
+            THƯ MỜI TỐT NGHIỆP
+          </div>
+          <h2>Chung vui cùng<br />GnurT nhé!</h2>
+          <p class="en">A new chapter begins.</p>
+          <div class="invitee">
+            <small>THÂN GỬI</small
+            ><strong>Kính mời mọi người</strong>
+          </div>
+          <p class="message">
+            GnurT trân trọng mời mọi người
+            đến tham dự lễ tốt nghiệp và
+            cùng lưu giữ những khoảnh khắc
+            đáng nhớ.
+          </p>
+          <div class="event-grid">
+            <div>
+              <small>THỜI GIAN</small
+              ><strong>07:30 · Thứ Sáu</strong
+              ><span>15 tháng 01 năm 2027</span>
+            </div>
+            <div>
+              <small>ĐỊA ĐIỂM</small
+              ><strong>Hội trường E3.05-01</strong
+              ><span>Thu Duc Campus</span>
+            </div>
+          </div>
+          <div class="welcome-contact">
+            Liên hệ khi đến dự: 0933356215 (GnurT)
+          </div>
+        </div>
+      </main>
+      <p class="welcome-footer">
+        Rất mong được gặp mọi
+        người! ★
+      </p>
+    </div>
+    <dialog
+      id="admin-dialog"
+      class="login-dialog"
+      aria-labelledby="login-title"
+    >
+      <form id="login-form" class="login-inner">
+        <h2 id="login-title">Khu vực Admin</h2>
+        <p>
+          Chọn các số để nhập mật
+          khẩu. Vị trí sẽ thay đổi sau
+          mỗi lần nhấn.
+        </p>
+        <label for="admin-password">Mật khẩu</label
+        ><input
+          id="admin-password"
+          type="password"
+          readonly
+          aria-label="Mật khẩu đã nhập"
+          placeholder="Chọn số bên dưới"
+        />
+        <div
+          id="number-pad"
+          class="number-pad"
+          aria-label="Bàn phím số"
+        ></div>
+        <p
+          id="login-error"
+          class="login-error"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
+        <div class="login-actions">
+          <button class="cancel" id="close-admin" type="button">
+            Hủy</button
+          ><button class="cancel" id="delete-digit" type="button">
+            Xóa số</button
+          ><button class="submit" id="submit-admin" type="submit" hidden>
+            Mở Admin
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <div class="page" id="admin-view" hidden>
+      <button type="button" class="back-home" id="back-home">
+        ← Về thiệp chung
+      </button>
+      <header class="top">
+        <div>HUTECH <span>★</span> GRADUATION DAY</div>
+        <div class="meta">A LITTLE INVITATION, A BIG MILESTONE</div>
+      </header>
+      <main class="layout">
+        <section class="intro">
+          <div class="tag">★ MỘT NGÀY THẬT ĐẶC BIỆT</div>
+          <h1>Thanh xuân này,<br /><em>có bạn là vui.</em></h1>
+          <p>
+            Một hành trình khép lại, một hành trình mới bắt đầu. GnurT mong bạn
+            sẽ cùng đến chung vui và lưu giữ khoảnh khắc đặc biệt này nhé!
+          </p>
+          <p class="date">15.01.2027 &nbsp; ★ &nbsp; THU DUC CAMPUS</p>
+        </section>
+        <section class="card-wrap">
+          <div class="stage">
+            <canvas
+              id="card"
+              width="1800"
+              height="2250"
+              aria-label="Thiệp mời tốt nghiệp"
+            ></canvas
+            ><input
+              id="guest"
+              class="guest"
+              maxlength="48"
+              placeholder="Nhập tên bạn bè..."
+              aria-label="Tên người được mời"
+            />
+          </div>
+          <button class="download" id="download">
+            ↓ &nbsp; Tải thiệp mời PNG
+          </button>
+        </section>
+      </main>
     </div>
     <script src="invitation.js"></script>
-<script src="admin.js"></script>
-</body>
-
+    <script src="admin.js"></script>
+  </body>
 </html>

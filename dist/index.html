@@ -239,7 +239,7 @@
             <section class="card-wrap">
                 <div class="stage"><canvas id="card" width="1800" height="2250"
                         aria-label="Thiệp mời tốt nghiệp"></canvas><input id="guest" class="guest"
-                        value="AE HomeGrown FC" maxlength="48" placeholder="Nhập tên bạn bè..."
+                        maxlength="48" placeholder="Nhập tên bạn bè..."
                         aria-label="Tên người được mời"></div><button class="download" id="download">↓ &nbsp; Tải thiệp
                     mời PNG</button>
             </section>
@@ -279,7 +279,7 @@
             if (photo.complete && photo.naturalWidth) { let h = 590, w = photo.naturalWidth * h / photo.naturalHeight, x = (1000 - w) / 2; round(x - 9, 368 - 9, w + 18, h + 18, 32, '#fff'); ctx.save(); ctx.beginPath(); ctx.roundRect(x, 368, w, h, 25); ctx.clip(); ctx.drawImage(photo, x, 368, w, h); ctx.restore() }
             memoryCard(project, 115, 650, -0.07); memoryCard(achievement, 885, 650, 0.07);
             round(104, 988, 792, 118, 24, '#ffffff'); text('THÂN MỜI', 500, 1022, 19, '#1686b8', 'bold', 'center');
-            let name = guest.value.trim() || 'Người bạn thân mến', size = 42; ctx.font = 'bold ' + size + 'px Arial'; while (ctx.measureText(name).width > 700 && size > 20) { size--; ctx.font = 'bold ' + size + 'px Arial' } text(name, 500, 1078, size, '#063e70', 'bold', 'center', 700);
+            let name = guest.value.trim(), size = 42; ctx.font = 'bold ' + size + 'px Arial'; while (ctx.measureText(name).width > 700 && size > 20) { size--; ctx.font = 'bold ' + size + 'px Arial' } text(name, 500, 1078, size, '#063e70', 'bold', 'center', 700);
             text('đến chung vui cùng GnurT trong ngày đặc biệt này!', 500, 1150, 25, '#356f91', 'normal', 'center', 850);
             ctx.strokeStyle = '#a2d4eb'; ctx.beginPath(); ctx.moveTo(125, 1183); ctx.lineTo(875, 1183); ctx.stroke();
             text('THỜI GIAN', 130, 1224, 19, '#1381b5', 'bold'); text('07:30 · Thứ Sáu', 130, 1261, 29, '#073f70', 'bold'); text('15 tháng 01 năm 2027', 130, 1296, 24, '#356f91');

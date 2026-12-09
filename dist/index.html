@@ -253,6 +253,34 @@
         function text(t, x, y, size, color, weight = 'normal', align = 'left', max = 950) { ctx.textAlign = align; ctx.fillStyle = color; ctx.font = weight + ' ' + size + 'px Arial'; ctx.fillText(t, x, y, max) }
         function round(x, y, w, h, r, fill) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); ctx.fillStyle = fill; ctx.fill() }
         function sparkle(x, y, r, color) { ctx.save(); ctx.translate(x, y); ctx.strokeStyle = color; ctx.lineWidth = 3; for (let i = 0; i < 8; i++) { ctx.rotate(Math.PI / 4); ctx.beginPath(); ctx.moveTo(0, r * .4); ctx.lineTo(0, r); ctx.stroke() } ctx.restore() }
+        function decorations() {
+            const colors = ['#168ac4', '#43bad9', '#f0bc46', '#78cdea'];
+            ctx.save();
+            ctx.strokeStyle = '#75bbd8'; ctx.lineWidth = 2;
+            ctx.beginPath(); ctx.moveTo(-50, 165); ctx.quadraticCurveTo(60, 210, 180, 172); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(820, 172); ctx.quadraticCurveTo(940, 210, 1050, 165); ctx.stroke();
+            for (let i = 0; i < 7; i++) {
+                for (const start of [-45, 825]) {
+                    const x = start + i * 32, y = 174 + Math.sin(i / 6 * Math.PI) * 19;
+                    ctx.fillStyle = colors[i % colors.length]; ctx.beginPath(); ctx.moveTo(x, y);
+                    ctx.lineTo(x + 23, y + 2); ctx.lineTo(x + 11, y + 25); ctx.closePath(); ctx.fill();
+                }
+            }
+            function balloon(x, y, color) {
+                ctx.strokeStyle = '#79afc3'; ctx.lineWidth = 1.5;
+                ctx.beginPath(); ctx.moveTo(x, y + 34); ctx.bezierCurveTo(x + 10, y + 52, x - 12, y + 65, x, y + 83); ctx.stroke();
+                ctx.fillStyle = color; ctx.beginPath(); ctx.ellipse(x, y, 22, 29, -.18, 0, Math.PI * 2); ctx.fill();
+                ctx.fillStyle = '#ffffff99'; ctx.beginPath(); ctx.ellipse(x - 8, y - 9, 4, 9, .3, 0, Math.PI * 2); ctx.fill();
+            }
+            balloon(-20, 405, '#6bc7ee'); balloon(24, 422, '#ffce62');
+            balloon(1020, 405, '#6bc7ee'); balloon(976, 422, '#ffce62');
+            const confetti = [[-35,900],[8,930],[50,904],[-22,1010],[34,1050],[1035,900],[992,930],[950,904],[1022,1010],[966,1050],[-30,1320],[30,1370],[1030,1320],[970,1370]];
+            confetti.forEach(([x,y], i) => {
+                ctx.save(); ctx.translate(x,y); ctx.rotate(i * .8);
+                ctx.fillStyle = colors[i % colors.length]; ctx.fillRect(-4,-9,8,18); ctx.restore();
+            });
+            ctx.restore();
+        }
         function memoryCard(img, x, y, angle) {
             if (!img.complete || !img.naturalWidth) return;
             ctx.save(); ctx.translate(x, y); ctx.rotate(angle);
@@ -268,6 +296,7 @@
             ctx.setTransform(1.5, 0, 0, 1.5, 0, 0); ctx.clearRect(0, 0, 1200, 1500);
             const bg = ctx.createLinearGradient(0, 0, 1200, 1500); bg.addColorStop(0, '#e3f5ff'); bg.addColorStop(.52, '#f8fdff'); bg.addColorStop(1, '#c5eaff'); ctx.fillStyle = bg; ctx.fillRect(0, 0, 1200, 1500);
             ctx.translate(100, 0);
+            decorations();
             ctx.fillStyle = '#065ca6'; ctx.fillRect(-100, 0, 1200, 17); ctx.strokeStyle = '#55afd8'; ctx.lineWidth = 2; ctx.strokeRect(-75, 25, 1150, 1450); ctx.strokeStyle = '#b1dcec'; ctx.strokeRect(-65, 35, 1130, 1430);
             ctx.globalAlpha = .48; ctx.fillStyle = '#a8dff4'; ctx.beginPath(); ctx.arc(80, 520, 90, 0, Math.PI * 2); ctx.arc(930, 760, 120, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1;
             if (logo.complete && logo.naturalWidth) ctx.drawImage(logo, 60, 48, 100, 100);

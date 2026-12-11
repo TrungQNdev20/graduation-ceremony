@@ -1125,6 +1125,32 @@ canvas {
 .welcome-footer {
   position: relative;
 }
+
+.welcome-top { margin-bottom: 24px; }
+.welcome-heading { margin-bottom: 0; }
+.wide-card { margin-top: 25px; }
+.celebrate-button {
+  margin-top: 18px;
+  padding: 11px 23px;
+  border: 0;
+  border-radius: 999px;
+  background: #087fb4;
+  color: #fff;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 18px #087fb433;
+}
+.celebrate-button:hover { background: #066b9b; }
+.celebrate-button:focus-visible { outline: 3px solid #efb83e; outline-offset: 3px; }
+.fireworks-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 50;
+  pointer-events: none;
+}
 @media (max-width: 800px) {
   .party-flag {
     width: 70px;

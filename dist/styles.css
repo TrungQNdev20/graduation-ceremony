@@ -1237,3 +1237,43 @@ canvas {
     height: 145px;
   }
 }
+
+/* Keep the portrait and invitation heading together on medium screens. */
+@media (min-width: 560px) and (max-width: 800px) {
+  .wide-content {
+    display: grid;
+    grid-template-columns: minmax(125px, 175px) minmax(0, 1fr);
+    column-gap: 26px;
+    align-items: start;
+    padding: 28px;
+  }
+  .wide-content > .uni-line { grid-column: 1 / -1; grid-row: 1; margin-bottom: 20px; }
+  .wide-content > .main-portrait {
+    grid-column: 1;
+    grid-row: 2 / 5;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    align-self: start;
+  }
+  .wide-content > .public-tag { grid-column: 2; grid-row: 2; margin-top: 4px; }
+  .wide-content > h2 { grid-column: 2; grid-row: 3; font-size: clamp(30px, 5vw, 40px); }
+  .wide-content > .en { grid-column: 2; grid-row: 4; margin-bottom: 0; }
+  .wide-content > .invitee,
+  .wide-content > .message,
+  .wide-content > .event-grid,
+  .wide-content > .welcome-contact { grid-column: 1 / -1; }
+  .wide-content > .invitee { margin-top: 22px; }
+  .wide-content > .message { margin: 16px 0; }
+}
+
+@media (max-width: 559px) {
+  .wide-content { padding: 24px 20px; }
+  .wide-content > .main-portrait { width: 140px; max-width: 45%; margin: 18px auto 0; }
+  .wide-content > .public-tag { margin-top: 20px; }
+  .wide-content > h2 { font-size: clamp(30px, 9vw, 40px); }
+  .invitee { padding: 13px 16px; }
+  .invitee strong { font-size: clamp(18px, 5vw, 23px); }
+  .event-grid { gap: 16px; }
+  .welcome-contact { overflow-wrap: anywhere; }
+}

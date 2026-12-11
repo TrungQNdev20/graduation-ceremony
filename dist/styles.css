@@ -1130,7 +1130,7 @@ canvas {
 .welcome-heading { margin-bottom: 0; }
 .wide-card { margin-top: 25px; }
 .celebrate-button {
-  margin-top: 18px;
+  margin: 0;
   padding: 11px 23px;
   border: 0;
   border-radius: 999px;
@@ -1143,6 +1143,15 @@ canvas {
 }
 .celebrate-button:hover { background: #066b9b; }
 .celebrate-button:focus-visible { outline: 3px solid #efb83e; outline-offset: 3px; }
+.uni-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.uni-brand { display: flex; align-items: center; gap: 12px; }
+.wide-content:after { content: none; }
 .fireworks-canvas {
   position: fixed;
   inset: 0;
@@ -1277,4 +1286,5 @@ canvas {
   .invitee strong { font-size: clamp(18px, 5vw, 23px); }
   .event-grid { gap: 16px; }
   .welcome-contact { overflow-wrap: anywhere; }
+  .uni-line .celebrate-button { margin: 0 auto; }
 }

@@ -37,7 +37,7 @@
     const color = rocket.color;
     for (let i = 0; i < count; i++) {
       const angle = (Math.PI * 2 * i) / count;
-      const speed = 3 + Math.random() * 3.5;
+      const speed = 4 + Math.random() * 4;
       particles.push({
         x: rocket.x, y: rocket.y,
         vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed,
@@ -66,9 +66,9 @@
     for (const p of current) {
       if (p.rocket) {
         const oldX = p.x, oldY = p.y;
-        p.progress += 0.025 * delta;
-        p.x += (p.targetX - p.x) * 0.035 * delta;
-        p.y += (p.targetY - p.y) * 0.055 * delta;
+        p.progress += 0.045 * delta;
+        p.x += (p.targetX - p.x) * 0.06 * delta;
+        p.y += (p.targetY - p.y) * 0.095 * delta;
         if (p.progress >= 1) { burst(p); continue; }
         ctx.globalAlpha = 1;
         ctx.strokeStyle = p.color;
